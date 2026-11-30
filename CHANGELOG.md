@@ -33,4 +33,7 @@
 ## Function Revision
 - Updated MooreSelectλ to use a more efficient neighborhood extraction method.
 
+## Game of Life 3D
+- Uploaded Conway's Game of Life 3D.xlsx to nested-array-prototypes
+
 
